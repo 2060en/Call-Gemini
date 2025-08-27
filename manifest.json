@@ -1,0 +1,43 @@
+{
+  "manifest_version": 3,
+  "name": "Call Gemini",
+  "version": "1.0.0",
+  "description": "一鍵開啟 Gemini 小視窗，免 API Key。",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": [
+    "tabs",
+    "windows",
+    "contextMenus",
+    "activeTab",
+    "scripting",
+    "clipboardWrite"
+  ],
+  "host_permissions": [
+    "https://gemini.google.com/*"
+  ],
+  "commands": {
+    "open_gemini_popup": {
+      "suggested_key": {
+        "default": "Alt+G"
+      },
+      "description": "開啟 Gemini 小視窗"
+    }
+  }
+}
+
